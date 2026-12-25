@@ -1,0 +1,1173 @@
+{
+"days": [
+{
+"d": "2026-12-22",
+"theme": "Opening Night",
+"hook": "Five big, friendly cities",
+"r": [
+"2f56b35d34",
+"68c6cc98eb",
+"74e949d4af",
+"1876013d1a",
+"b9d0cdf69c"
+]
+},
+{
+"d": "2026-12-23",
+"theme": "Market Day",
+"hook": "Signs stacked on signs",
+"r": [
+"38d898a71a",
+"c0e7e5fba6",
+"264ffcf17c",
+"5862b29432",
+"abe88cfbe1"
+]
+},
+{
+"d": "2026-12-24",
+"theme": "The Night Before",
+"hook": "Cold places with warm windows",
+"r": [
+"dfd821702c",
+"708ed2fadf",
+"392c326ebf",
+"a99d1939e1",
+"109a68999f"
+]
+},
+{
+"d": "2026-12-25",
+"theme": "Warm Christmas",
+"hook": "Holiday heat",
+"r": [
+"e63cedab49",
+"c4b4384fc0",
+"9f797fcff4",
+"2fdb5a0be4",
+"a70fdb9391"
+]
+},
+{
+"d": "2026-12-26",
+"theme": "Script Swap",
+"hook": "Five alphabets",
+"r": [
+"a6a53258f7",
+"89b466ed03",
+"8e6475f802",
+"bc229d9a91",
+"8e988000e2"
+]
+},
+{
+"d": "2026-12-27",
+"theme": "Small Towns",
+"hook": "No skyline to save you",
+"r": [
+"7d6fc10a4f",
+"5ff0269d73",
+"76819a76f8",
+"8ab32b51e9",
+"0477049f3a"
+]
+},
+{
+"d": "2026-12-28",
+"theme": "Island Hop",
+"hook": "Water on every side",
+"r": [
+"ac38a0018e",
+"09c528b043",
+"20b4b7a958",
+"dfc70ec97e",
+"54802f1859"
+]
+},
+{
+"d": "2026-12-29",
+"theme": "Twin Trouble",
+"hook": "Five cities that get mixed up",
+"r": [
+"c32f871514",
+"155c624c66",
+"8b44580f61",
+"8da19d14dc",
+"63aabf63fb"
+]
+},
+{
+"d": "2026-12-30",
+"theme": "Big Streets",
+"hook": "Famous roads from a strange angle",
+"r": [
+"a7cdaaf3b2",
+"34f7bea026",
+"c509917210",
+"6f507effbc",
+"2feca8582a"
+]
+},
+{
+"d": "2026-12-31",
+"theme": "Countdown",
+"hook": "Follow midnight around the world",
+"r": [
+"5c07453b80",
+"1fd680a843",
+"2dbb275c5e",
+"cff2e6edde",
+"3ccb8bd5b4"
+]
+},
+{
+"d": "2027-01-01",
+"theme": "New Year Final",
+"hook": "The hardest five",
+"r": [
+"77fb1ec515",
+"5577989794",
+"16bc065b45",
+"7dd1843c6f",
+"5c947450a9"
+]
+},
+{
+"d": "2027-01-02",
+"theme": "Easy Does It",
+"hook": "A gentle start to the year",
+"r": [
+"0ec22ab6f7",
+"5d741432d8",
+"21bd0ca4a6",
+"4e6763915c",
+"2b6d261b01"
+]
+},
+{
+"d": "2027-01-03",
+"theme": "River Cities",
+"hook": "There is a bridge nearby",
+"r": [
+"fedc4b31f6",
+"945c07a1ce",
+"ff91e89627",
+"7148db081c",
+"67c1722166"
+]
+},
+{
+"d": "2027-01-04",
+"theme": "Capital Letters",
+"hook": "Five national capitals",
+"r": [
+"04b7cc5b01",
+"efd8f1dc47",
+"dfbbe3b0f0",
+"5191b76ff6",
+"77f9f3a783"
+]
+},
+{
+"d": "2027-01-05",
+"theme": "Mountain Air",
+"hook": "Peaks at the end of the street",
+"r": [
+"cf4f191318",
+"cd48e1e0a0",
+"eff2f7331b",
+"bc8cb83fab",
+"27c7b7e18c"
+]
+},
+{
+"d": "2027-01-06",
+"theme": "Hablamos Español",
+"hook": "Five streets where Spanish does the talking",
+"r": [
+"eb5fbcc218",
+"42b694fe94",
+"d48874c7f6",
+"c4129ab48d",
+"96300f8c4e"
+]
+},
+{
+"d": "2027-01-07",
+"theme": "Harbour Lights",
+"hook": "Five port cities",
+"r": [
+"ff02c54a94",
+"8a1b5f658f",
+"ca64561bbb",
+"247c766dde",
+"8a7a1b18a3"
+]
+},
+{
+"d": "2027-01-08",
+"theme": "High Latitude",
+"hook": "Short days in January",
+"r": [
+"e023bbd6da",
+"a1c9d0a743",
+"be6ea50998",
+"5482ee45ea",
+"6b79cfe650"
+]
+},
+{
+"d": "2027-01-09",
+"theme": "Near the Equator",
+"hook": "Twelve hours of daylight, every day",
+"r": [
+"48ba9594e0",
+"745d2dde6e",
+"5ab1b72f8a",
+"d1488f4c45",
+"615ff44bea"
+]
+},
+{
+"d": "2027-01-10",
+"theme": "Sunday Stroll",
+"hook": "Old streets made for walking",
+"r": [
+"eb7da45e12",
+"65688ca696",
+"cb578afc16",
+"d1d0dd4b13",
+"c35c57b1aa"
+]
+},
+{
+"d": "2027-01-11",
+"theme": "Olympic Cities",
+"hook": "All five have hosted the Games",
+"r": [
+"2101475367",
+"4e1784e2fa",
+"d4ad2054c7",
+"adf4db492f",
+"dc70d9cf9e"
+]
+},
+{
+"d": "2027-01-12",
+"theme": "On the Rails",
+"hook": "Listen for the tram bell",
+"r": [
+"97dc0151d8",
+"b7ae06c5e9",
+"a386578e78",
+"4531ad1d79",
+"283d9803da"
+]
+},
+{
+"d": "2027-01-13",
+"theme": "South of the Line",
+"hook": "Every street sits below the equator",
+"r": [
+"4c88b3909d",
+"4544a4cd79",
+"5574bc2cee",
+"354bc6a764",
+"43d6bf9e82"
+]
+},
+{
+"d": "2027-01-14",
+"theme": "Second City",
+"hook": "Not one national capital",
+"r": [
+"113df21f3b",
+"0e3913ecc9",
+"494a00c4fc",
+"2598b35a6c",
+"cc8d4051a5"
+]
+},
+{
+"d": "2027-01-15",
+"theme": "En Français",
+"hook": "Five streets where French gets you by",
+"r": [
+"3103e92fd0",
+"7f04f8e141",
+"0206fc3db0",
+"567241646c",
+"49e0312afd"
+]
+},
+{
+"d": "2027-01-16",
+"theme": "Scooter Season",
+"hook": "Listen for the engines",
+"r": [
+"c8c11fe786",
+"8dfe1f8e90",
+"44c72ab704",
+"103f6ae975",
+"7b717bfd65"
+]
+},
+{
+"d": "2027-01-17",
+"theme": "State by State",
+"hook": "Five stops in the United States",
+"r": [
+"e14d371e4b",
+"8784942d7a",
+"2ff7788892",
+"9051dde8bb",
+"d453bd39a0"
+]
+},
+{
+"d": "2027-01-18",
+"theme": "Match Day",
+"hook": "Five cities with famous football clubs",
+"r": [
+"1b3eb32f8c",
+"d5f182a632",
+"28d1efedcf",
+"4c9dc58d40",
+"e42fe85243"
+]
+},
+{
+"d": "2027-01-19",
+"theme": "Baltic to Balkans",
+"hook": "Five streets in the eastern half of Europe",
+"r": [
+"1671895ad9",
+"f660536786",
+"f9426d6724",
+"2baa568126",
+"5f1c587f31"
+]
+},
+{
+"d": "2027-01-20",
+"theme": "Tour de France",
+"hook": "Five cities, one country",
+"r": [
+"e0a1595cea",
+"be8becdf03",
+"aee5fa4e35",
+"66ec9fbc9a",
+"9714fe7a9c"
+]
+},
+{
+"d": "2027-01-21",
+"theme": "Keep Left",
+"hook": "Everyone here drives on the left",
+"r": [
+"f259e3e847",
+"6f5977d95a",
+"312a112949",
+"6131d9d504",
+"6ebdf01613"
+]
+},
+{
+"d": "2027-01-22",
+"theme": "Snow Day",
+"hook": "Bring gloves",
+"r": [
+"3802999a56",
+"5e5765c06e",
+"de0e2b22a4",
+"7f6a889d12",
+"51e33ee7bd"
+]
+},
+{
+"d": "2027-01-23",
+"theme": "Asia Express",
+"hook": "One continent, five countries",
+"r": [
+"76de717190",
+"a59943dd02",
+"7d004c06d6",
+"33e9f76f04",
+"d2ae435e47"
+]
+},
+{
+"d": "2027-01-24",
+"theme": "La Dolce Vita",
+"hook": "Five Italian streets",
+"r": [
+"4cf8374ee7",
+"5266cb71d0",
+"3867864d24",
+"bbea8620c6",
+"f2ae322acc"
+]
+},
+{
+"d": "2027-01-25",
+"theme": "Short Names",
+"hook": "Four or five letters each",
+"r": [
+"998d92b1c5",
+"eda4ff604d",
+"f9199fdfd2",
+"f6907b1e73",
+"fd7cb03357"
+]
+},
+{
+"d": "2027-01-26",
+"theme": "Africa Bound",
+"hook": "One huge continent",
+"r": [
+"4f10ee3840",
+"1a19113d42",
+"80bc74ab72",
+"6497eed5dc",
+"09eb2cf4c2"
+]
+},
+{
+"d": "2027-01-27",
+"theme": "Crowned Heads",
+"hook": "Every country here has a monarch",
+"r": [
+"8d2339fde6",
+"3a4d9c2768",
+"ab5ad0dc0c",
+"4e0a3c6937",
+"dad1051fbf"
+]
+},
+{
+"d": "2027-01-28",
+"theme": "Autobahn",
+"hook": "Five German cities",
+"r": [
+"6b36f945bd",
+"1164354a94",
+"6b664fe930",
+"2cca122896",
+"096938a512"
+]
+},
+{
+"d": "2027-01-29",
+"theme": "Edge of the Map",
+"hook": "A long way from the crowds",
+"r": [
+"0d1c8dde35",
+"955d8d58f7",
+"e650d1eed1",
+"c5a93979aa",
+"89baed011b"
+]
+},
+{
+"d": "2027-01-30",
+"theme": "Coffee Break",
+"hook": "Five streets that need a second look",
+"r": [
+"3aec2020eb",
+"de674c61cc",
+"8b7e1e0839",
+"03e32582bd",
+"e15d02fbeb"
+]
+},
+{
+"d": "2027-01-31",
+"theme": "Red, White and Blue",
+"hook": "Every flag has the same three colours",
+"r": [
+"2ffa77b8bc",
+"fc0fcc80a1",
+"9744d7921b",
+"d63fc0b36a",
+"849d021e71"
+]
+},
+{
+"d": "2027-02-01",
+"theme": "Far From the Sea",
+"hook": "No beach for miles",
+"r": [
+"5da9903ccc",
+"acdba5a2cd",
+"8db214f1f1",
+"67137a9596",
+"975706431a"
+]
+},
+{
+"d": "2027-02-02",
+"theme": "Groundhog Day",
+"hook": "Haven’t we been here before?",
+"r": [
+"97cafab750",
+"0352b8b21f",
+"c92f6394d0",
+"41dccec543",
+"854eaec52b"
+]
+},
+{
+"d": "2027-02-03",
+"theme": "Latin Beat",
+"hook": "Between Mexico and the Andes",
+"r": [
+"48e5cfe8c7",
+"8479bb1531",
+"749ff471f3",
+"b4c5498b0e",
+"46e4f6821c"
+]
+},
+{
+"d": "2027-02-04",
+"theme": "By the Sea",
+"hook": "The water is closer than it looks",
+"r": [
+"0387e3ac1e",
+"104d3b9916",
+"103aff8b4c",
+"eb9f64b885",
+"2110fe3905"
+]
+},
+{
+"d": "2027-02-05",
+"theme": "Road Trip",
+"hook": "Five American cities, full tank",
+"r": [
+"86cfb4b5de",
+"6c42c937b5",
+"fbd127f232",
+"2eb953d001",
+"edd7fa5add"
+]
+},
+{
+"d": "2027-02-06",
+"theme": "Lunar New Year",
+"hook": "Places that mark the holiday today",
+"r": [
+"5ea6c727eb",
+"3f791c8c24",
+"aa2ddedae4",
+"6594138c9d",
+"11b28fca6b"
+]
+},
+{
+"d": "2027-02-07",
+"theme": "Two Alphabets",
+"hook": "At least two scripts on one street",
+"r": [
+"6bf89ff5e5",
+"456b81ad37",
+"5824235c8a",
+"a5d25561f6",
+"132c93e107"
+]
+},
+{
+"d": "2027-02-08",
+"theme": "Student Quarter",
+"hook": "Big universities, small rents",
+"r": [
+"f3a787dcdf",
+"96b110d7d0",
+"4320b66234",
+"8de5627292",
+"d5375788b7"
+]
+},
+{
+"d": "2027-02-09",
+"theme": "B Side",
+"hook": "Every city starts with B",
+"r": [
+"9265378455",
+"1ea6b12ab0",
+"51fe9b9955",
+"0ae3f15f78",
+"04de054525"
+]
+},
+{
+"d": "2027-02-10",
+"theme": "M Street",
+"hook": "Every city starts with M",
+"r": [
+"36a4d5b21b",
+"045e90474e",
+"0d01a31e93",
+"eaffd66a63",
+"a6afc9cdc1"
+]
+},
+{
+"d": "2027-02-11",
+"theme": "World Tour",
+"hook": "Five continents in five minutes",
+"r": [
+"21e810bfcd",
+"76f7040abd",
+"eeb5e6de20",
+"cfbc49ba6f",
+"bcb1f75aad"
+]
+},
+{
+"d": "2027-02-12",
+"theme": "Lucky Dip",
+"hook": "Anything can turn up",
+"r": [
+"4df0aa94ed",
+"1f38dabb40",
+"6faac03982",
+"138ef452c8",
+"3ded154730"
+]
+},
+{
+"d": "2027-02-13",
+"theme": "Long Names",
+"hook": "Ten letters or more",
+"r": [
+"44812abbd5",
+"0c2ffa17b8",
+"9a6ddbe693",
+"df76f73bc2",
+"7627541d6c"
+]
+},
+{
+"d": "2027-02-14",
+"theme": "City of Love",
+"hook": "Five places to bring a date",
+"r": [
+"47a061bb85",
+"65ca5dbc99",
+"547b2b21cd",
+"d9106e87a2",
+"b5117d097c"
+]
+},
+{
+"d": "2027-02-15",
+"theme": "Hot and Cold",
+"hook": "Sunscreen first, then a scarf",
+"r": [
+"01b23dc29d",
+"81fc13b0ec",
+"f717bc7e91",
+"44c2a27a78",
+"09e6ec68d7"
+]
+},
+{
+"d": "2027-02-16",
+"theme": "Window Shopping",
+"hook": "Read the glass, not the skyline",
+"r": [
+"f09e0e4a9b",
+"1c2f3ee9d9",
+"a563c884aa",
+"e09206bee2",
+"68eeeb9a72"
+]
+},
+{
+"d": "2027-02-17",
+"theme": "Clock Watchers",
+"hook": "Five streets, five time zones",
+"r": [
+"bfefc0da96",
+"68d7cbd47b",
+"f2f217bbeb",
+"59e11cbc1d",
+"3b35220d49"
+]
+},
+{
+"d": "2027-02-18",
+"theme": "Tricky Signs",
+"hook": "Do not trust the first word you see",
+"r": [
+"075d3ea85e",
+"fa992724d7",
+"c638273121",
+"eca49205dc",
+"a465c7c99a"
+]
+},
+{
+"d": "2027-02-19",
+"theme": "Encore",
+"hook": "Five more from the big names",
+"r": [
+"9693b771e1",
+"ade957dd32",
+"4a296ae434",
+"4fc47099fd",
+"5558377703"
+]
+},
+{
+"d": "2027-02-20",
+"theme": "Around the Corner",
+"hook": "The answer is one street over",
+"r": [
+"c087321810",
+"0329052a01",
+"aa719ec9df",
+"f274289113",
+"e2169abd47"
+]
+},
+{
+"d": "2027-02-21",
+"theme": "The Hard Way",
+"hook": "No famous names tonight",
+"r": [
+"110a93e823",
+"5b5102ab0d",
+"da3a82f836",
+"2aebef11cb",
+"a18ef74917"
+]
+},
+{
+"d": "2027-02-22",
+"theme": "Last Stop",
+"hook": "The last five streets of the season",
+"r": [
+"b9315b50be",
+"bd3cbca557",
+"f008e62a20",
+"9d016519c4",
+"dbf7a762a4"
+]
+}
+],
+"practice": [
+"b5e600a5fb",
+"056eda3b75",
+"4277e0cab3",
+"5f9d92542a",
+"15aac1a412",
+"358aee8d97",
+"e61a45ba35",
+"f102109218",
+"b627514f61",
+"72c74077eb",
+"e7d2463a04",
+"e5d090377c",
+"075d8ba56f",
+"bc7e7abbd9",
+"aefb1b76e3",
+"63e9c76090",
+"1f480504b4",
+"6e0ea59d85",
+"375582df93",
+"f22be2be4a",
+"442437ca5b",
+"73ad90dc1c",
+"644185b8c4",
+"5c24d34612",
+"936ce552e3",
+"3df37a9388",
+"dd4154dd52",
+"b83bb75288",
+"f596e68649",
+"92a0a0afa6",
+"4ec44f7e86",
+"9f429b62a8",
+"9028c6e3ae",
+"a8c21bf429",
+"32b9c3aa51",
+"34260af3b7",
+"3cfc0f1de6",
+"d608cf16c5",
+"ee4b5b9a82",
+"086de4d29c",
+"a7a4a1db52",
+"4396871d93"
+],
+"home": {
+"id": "6cc4dd9322",
+"yaw": 303
+},
+"admin": {
+"salt": "zoomguessr-admin",
+"n": 250000,
+"hash": "769d1aff4c11e585280907dcfeeb5c3a994dfceadec9aa07bfe147d0bbafe866"
+},
+"img": {
+"6cc4dd9322": 0,
+"0352b8b21f": 1,
+"efd8f1dc47": 2,
+"494a00c4fc": 3,
+"67c1722166": 4,
+"be8becdf03": 5,
+"8b7e1e0839": 6,
+"0477049f3a": 7,
+"cfbc49ba6f": 8,
+"8d2339fde6": 9,
+"f102109218": 10,
+"8479bb1531": 11,
+"8b44580f61": 12,
+"fa992724d7": 13,
+"3aec2020eb": 14,
+"056eda3b75": 15,
+"de0e2b22a4": 16,
+"8da19d14dc": 17,
+"3cfc0f1de6": 18,
+"43d6bf9e82": 19,
+"2ffa77b8bc": 20,
+"fd7cb03357": 21,
+"5558377703": 22,
+"3b35220d49": 23,
+"b9315b50be": 24,
+"20b4b7a958": 25,
+"dd4154dd52": 26,
+"41dccec543": 27,
+"4e0a3c6937": 28,
+"3802999a56": 29,
+"f09e0e4a9b": 30,
+"3f791c8c24": 31,
+"21e810bfcd": 32,
+"a1c9d0a743": 33,
+"2aebef11cb": 34,
+"6b664fe930": 35,
+"749ff471f3": 36,
+"4df0aa94ed": 37,
+"c5a93979aa": 38,
+"f2ae322acc": 39,
+"e15d02fbeb": 40,
+"5da9903ccc": 41,
+"7d6fc10a4f": 42,
+"ab5ad0dc0c": 43,
+"b4c5498b0e": 44,
+"c4b4384fc0": 45,
+"28d1efedcf": 46,
+"e2169abd47": 47,
+"96b110d7d0": 48,
+"b9d0cdf69c": 49,
+"68c6cc98eb": 50,
+"a18ef74917": 51,
+"a6afc9cdc1": 52,
+"2f56b35d34": 53,
+"5ea6c727eb": 54,
+"bc229d9a91": 55,
+"a465c7c99a": 56,
+"8dfe1f8e90": 57,
+"4f10ee3840": 58,
+"5e5765c06e": 59,
+"f596e68649": 60,
+"bbea8620c6": 61,
+"81fc13b0ec": 62,
+"955d8d58f7": 63,
+"dfbbe3b0f0": 64,
+"5c24d34612": 65,
+"c4129ab48d": 66,
+"d9106e87a2": 67,
+"d2ae435e47": 68,
+"375582df93": 69,
+"c509917210": 70,
+"4c9dc58d40": 71,
+"76f7040abd": 72,
+"c087321810": 73,
+"65ca5dbc99": 74,
+"1f38dabb40": 75,
+"854eaec52b": 76,
+"f717bc7e91": 77,
+"849d021e71": 78,
+"eb7da45e12": 79,
+"e023bbd6da": 80,
+"103f6ae975": 81,
+"73ad90dc1c": 82,
+"fedc4b31f6": 83,
+"a563c884aa": 84,
+"283d9803da": 85,
+"a5d25561f6": 86,
+"d63fc0b36a": 87,
+"103aff8b4c": 88,
+"113df21f3b": 89,
+"c638273121": 90,
+"7148db081c": 91,
+"5f9d92542a": 92,
+"bcb1f75aad": 93,
+"86cfb4b5de": 94,
+"9693b771e1": 95,
+"bd3cbca557": 96,
+"a386578e78": 97,
+"9f797fcff4": 98,
+"8de5627292": 99,
+"4277e0cab3": 100,
+"6c42c937b5": 101,
+"745d2dde6e": 102,
+"eeb5e6de20": 103,
+"68eeeb9a72": 104,
+"8e988000e2": 105,
+"be6ea50998": 106,
+"075d3ea85e": 107,
+"3ccb8bd5b4": 108,
+"5ff0269d73": 109,
+"dad1051fbf": 110,
+"48ba9594e0": 111,
+"4fc47099fd": 112,
+"6131d9d504": 113,
+"945c07a1ce": 114,
+"e7d2463a04": 115,
+"138ef452c8": 116,
+"8ab32b51e9": 117,
+"392c326ebf": 118,
+"ee4b5b9a82": 119,
+"7f6a889d12": 120,
+"8e6475f802": 121,
+"09e6ec68d7": 122,
+"44c72ab704": 123,
+"bc8cb83fab": 124,
+"d1488f4c45": 125,
+"975706431a": 126,
+"bc7e7abbd9": 127,
+"4c88b3909d": 128,
+"0c2ffa17b8": 129,
+"46e4f6821c": 130,
+"d453bd39a0": 131,
+"eaffd66a63": 132,
+"f3a787dcdf": 133,
+"66ec9fbc9a": 134,
+"f274289113": 135,
+"9265378455": 136,
+"67137a9596": 137,
+"6b36f945bd": 138,
+"36a4d5b21b": 139,
+"d608cf16c5": 140,
+"edd7fa5add": 141,
+"5862b29432": 142,
+"09c528b043": 143,
+"3ded154730": 144,
+"a7cdaaf3b2": 145,
+"312a112949": 146,
+"132c93e107": 147,
+"1164354a94": 148,
+"03e32582bd": 149,
+"5b5102ab0d": 150,
+"f2f217bbeb": 151,
+"63aabf63fb": 152,
+"6b79cfe650": 153,
+"644185b8c4": 154,
+"dbf7a762a4": 155,
+"b5e600a5fb": 156,
+"42b694fe94": 157,
+"15aac1a412": 158,
+"16bc065b45": 159,
+"c8c11fe786": 160,
+"936ce552e3": 161,
+"ca64561bbb": 162,
+"3867864d24": 163,
+"f259e3e847": 164,
+"442437ca5b": 165,
+"2feca8582a": 166,
+"7d004c06d6": 167,
+"9f429b62a8": 168,
+"97dc0151d8": 169,
+"4531ad1d79": 170,
+"7627541d6c": 171,
+"6ebdf01613": 172,
+"eff2f7331b": 173,
+"4396871d93": 174,
+"33e9f76f04": 175,
+"7b717bfd65": 176,
+"38d898a71a": 177,
+"3a4d9c2768": 178,
+"5ab1b72f8a": 179,
+"f9426d6724": 180,
+"80bc74ab72": 181,
+"2fdb5a0be4": 182,
+"4a296ae434": 183,
+"ff02c54a94": 184,
+"21bd0ca4a6": 185,
+"e42fe85243": 186,
+"74e949d4af": 187,
+"5c07453b80": 188,
+"ade957dd32": 189,
+"4ec44f7e86": 190,
+"34260af3b7": 191,
+"e63cedab49": 192,
+"6faac03982": 193,
+"8a7a1b18a3": 194,
+"e14d371e4b": 195,
+"dfd821702c": 196,
+"0d1c8dde35": 197,
+"72c74077eb": 198,
+"2598b35a6c": 199,
+"567241646c": 200,
+"109a68999f": 201,
+"dfc70ec97e": 202,
+"0ec22ab6f7": 203,
+"0329052a01": 204,
+"e61a45ba35": 205,
+"7f04f8e141": 206,
+"9028c6e3ae": 207,
+"04de054525": 208,
+"0ae3f15f78": 209,
+"547b2b21cd": 210,
+"6497eed5dc": 211,
+"b83bb75288": 212,
+"c32f871514": 213,
+"4e6763915c": 214,
+"34f7bea026": 215,
+"cff2e6edde": 216,
+"5c947450a9": 217,
+"eb5fbcc218": 218,
+"da3a82f836": 219,
+"68d7cbd47b": 220,
+"5191b76ff6": 221,
+"adf4db492f": 222,
+"a99d1939e1": 223,
+"9d016519c4": 224,
+"3103e92fd0": 225,
+"ff91e89627": 226,
+"54802f1859": 227,
+"48e5cfe8c7": 228,
+"6594138c9d": 229,
+"7dd1843c6f": 230,
+"77f9f3a783": 231,
+"615ff44bea": 232,
+"f008e62a20": 233,
+"aa2ddedae4": 234,
+"5574bc2cee": 235,
+"708ed2fadf": 236,
+"2baa568126": 237,
+"9744d7921b": 238,
+"075d8ba56f": 239,
+"cf4f191318": 240,
+"1876013d1a": 241,
+"1ea6b12ab0": 242,
+"e5d090377c": 243,
+"0e3913ecc9": 244,
+"92a0a0afa6": 245,
+"89b466ed03": 246,
+"264ffcf17c": 247,
+"2ff7788892": 248,
+"2dbb275c5e": 249,
+"155c624c66": 250,
+"96300f8c4e": 251,
+"998d92b1c5": 252,
+"f9199fdfd2": 253,
+"f6907b1e73": 254,
+"ac38a0018e": 255,
+"8a1b5f658f": 256,
+"fbd127f232": 257,
+"a6a53258f7": 258,
+"1fd680a843": 259,
+"51fe9b9955": 260,
+"0387e3ac1e": 261,
+"086de4d29c": 262,
+"f660536786": 263,
+"aa719ec9df": 264,
+"11b28fca6b": 265,
+"01b23dc29d": 266,
+"9051dde8bb": 267,
+"76de717190": 268,
+"abe88cfbe1": 269,
+"04b7cc5b01": 270,
+"2101475367": 271,
+"d48874c7f6": 272,
+"65688ca696": 273,
+"358aee8d97": 274,
+"df76f73bc2": 275,
+"d1d0dd4b13": 276,
+"d5375788b7": 277,
+"acdba5a2cd": 278,
+"b627514f61": 279,
+"5824235c8a": 280,
+"eda4ff604d": 281,
+"9714fe7a9c": 282,
+"77fb1ec515": 283,
+"0d01a31e93": 284,
+"aee5fa4e35": 285,
+"104d3b9916": 286,
+"09eb2cf4c2": 287,
+"045e90474e": 288,
+"8784942d7a": 289,
+"32b9c3aa51": 290,
+"de674c61cc": 291,
+"a7a4a1db52": 292,
+"4cf8374ee7": 293,
+"5482ee45ea": 294,
+"d5f182a632": 295,
+"8db214f1f1": 296,
+"110a93e823": 297,
+"bfefc0da96": 298,
+"76819a76f8": 299,
+"2eb953d001": 300,
+"eb9f64b885": 301,
+"9a6ddbe693": 302,
+"5d741432d8": 303,
+"27c7b7e18c": 304,
+"e0a1595cea": 305,
+"1b3eb32f8c": 306,
+"a59943dd02": 307,
+"d4ad2054c7": 308,
+"2110fe3905": 309,
+"eca49205dc": 310,
+"6f507effbc": 311,
+"49e0312afd": 312,
+"247c766dde": 313,
+"1a19113d42": 314,
+"c35c57b1aa": 315,
+"dc70d9cf9e": 316,
+"97cafab750": 317,
+"cd48e1e0a0": 318,
+"456b81ad37": 319,
+"1c2f3ee9d9": 320,
+"1671895ad9": 321,
+"fc0fcc80a1": 322,
+"4e1784e2fa": 323,
+"47a061bb85": 324,
+"a70fdb9391": 325,
+"c0e7e5fba6": 326,
+"59e11cbc1d": 327,
+"c92f6394d0": 328,
+"1f480504b4": 329,
+"2cca122896": 330,
+"6bf89ff5e5": 331,
+"6f5977d95a": 332,
+"4320b66234": 333,
+"89baed011b": 334,
+"b7ae06c5e9": 335,
+"44812abbd5": 336,
+"3df37a9388": 337,
+"aefb1b76e3": 338,
+"096938a512": 339,
+"5f1c587f31": 340,
+"0206fc3db0": 341,
+"b5117d097c": 342,
+"f22be2be4a": 343,
+"e650d1eed1": 344,
+"cb578afc16": 345,
+"354bc6a764": 346,
+"51e33ee7bd": 347,
+"e09206bee2": 348,
+"cc8d4051a5": 349,
+"a8c21bf429": 350,
+"63e9c76090": 351,
+"2b6d261b01": 352,
+"44c2a27a78": 353,
+"5266cb71d0": 354,
+"4544a4cd79": 355,
+"6e0ea59d85": 356,
+"5577989794": 357
+}
+}

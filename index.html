@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ZoomGuessr</title>
+<meta name="claude:search" content="ZoomGuessr is a daily street-guessing geography game. You start zoomed in on one sign, then zoom out in five stages up to a 360° spin and a short walk, and drop a pin on a world map. Guessing earlier scores more. It looks like blue enamel street signs over full-screen street photos. Similar to GeoGuessr.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&family=Overpass+Mono:wght@600;700&display=swap">
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<div id="stage"><canvas id="pano" aria-label="Street view"></canvas><div id="shade"></div></div>
+
+<main id="home" class="screen">
+  <div class="plate">
+    <h1 aria-label="ZoomGuessr">Z<i class="iris"></i><i class="iris"></i>mGuessr</h1>
+    <p id="tag">One sign. Name the place now for huge points, or zoom out and pay for a better clue.</p>
+  </div>
+  <div class="today">
+    <p id="todayline"></p>
+    <button id="play" class="sign big">Play today’s game</button>
+    <p id="nextline"></p>
+  </div>
+  <dl id="stats"></dl>
+  <nav id="links">
+    <button class="sign small" data-go="archive">Archive</button>
+    <button class="sign small" data-go="practice">Practice</button>
+    <button class="sign small" data-go="how">How to play</button>
+    <button class="sign small" data-go="sound">Sound</button>
+    <button class="sign small" data-go="admin">Admin</button>
+  </nav>
+  <button class="link" data-go="credits">Photo and map credits</button>
+</main>
+
+<section id="round" class="screen" hidden>
+  <header id="hud">
+    <div id="hudL"><b id="rno"></b><span id="rtheme"></span></div>
+    <div id="rings" role="img"></div>
+    <div id="hudR"><b id="pts"></b><button id="menuBtn" class="chip" aria-label="Menu">Menu</button></div>
+  </header>
+  <div id="clockbox"><div id="runname"></div><div id="clock"></div><div id="upto"></div></div>
+  <div id="cue" aria-live="polite"></div>
+  <div id="walk" hidden>
+    <button class="sign small" id="fwd">Forward</button><button class="sign small" id="back">Back</button><button class="sign small" id="home0">Start</button>
+  </div>
+  <button id="zoom" class="sign"><span>Zoom out</span> <em id="cost"></em></button>
+  <button id="mapToggle" class="sign">Map</button>
+  <div id="guess">
+    <div class="mapbox"><canvas id="gmap" tabindex="0" aria-label="World map. Arrow keys move, plus and minus zoom, space drops your pin."></canvas>
+      <div class="zb"><button id="zin" aria-label="Zoom map in">+</button><button id="zoutb" aria-label="Zoom map out">−</button><button id="bigmap" aria-label="Make the map bigger or smaller">⤢</button></div></div>
+    <button id="lock" class="sign go" disabled>Place your pin</button>
+  </div>
+  <p id="credit"></p>
+</section>
+
+<section id="reveal" class="screen" hidden>
+  <canvas id="rmap" tabindex="0" aria-label="Map with your guess and the answer"></canvas>
+  <div id="badge" class="sign" hidden></div>
+  <div id="rcard">
+    <p id="verdict"></p>
+    <h2 id="place"></h2>
+    <p id="dist"></p>
+    <div id="bars"></div>
+    <p id="fact"></p>
+    <p id="src"></p>
+    <button id="next" class="sign big">Next street</button>
+  </div>
+</section>
+
+<section id="final" class="screen scrolls" hidden><div class="sheet" id="finalbody"></div></section>
+<section id="panel" class="screen scrolls" hidden><div class="sheet" id="panelbody"></div></section>
+<div id="count" hidden></div>
+<div id="wait" hidden>Finding the street…</div>
+<dialog id="menu"></dialog>
+
+<script src="js/scoring.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/pano.js"></script>
+<script src="js/map.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
